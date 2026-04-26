@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# dbt build artifacts
+dbt/target/
+dbt/logs/
+
+# Local dbt user/config files
+dbt/.user.yml
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

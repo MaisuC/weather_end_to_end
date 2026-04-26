@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    database: USER_DB_BEETLE
+    schema: raw
+    description: "Schema which stores raw weather tables loaded by Airflow ETL"
+    tables:
+      - name: weather_data_lab2
+        identifier: weather_data_lab2
+        description: "Daily weather data including latitude, longitude, date, temp_max, temp_min, precipitation, weather_code, and city"
